@@ -30,7 +30,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇦🇹 奥地利 (Austria) 04 - xiaohe
-  server: ancient-haze-d203.vpnetwork3567.workers.dev
+  server: 172.67.199.12
   port: 443
   udp: true
   type: vless
