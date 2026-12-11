@@ -18,7 +18,7 @@ proxies:
   servername: betmenvpn.store
   client-fingerprint: chrome
 - name: 🇧🇬 保加利亚 (Bulgaria) 02 - xiaohe
-  server: 195.123.226.21
+  server: leviko-bg7273.shopingggg.ir
   port: 443
   udp: true
   type: vless
