@@ -40,7 +40,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇯 TJ 04 - xiaohe
-  server: 186.241.190.7
+  server: leviko-tj8457.shopingggg.ir
   port: 52014
   udp: true
   type: vless
@@ -51,7 +51,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
