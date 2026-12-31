@@ -21,7 +21,7 @@
       "tls": {
         "enabled": true,
         "server_name": "kz1.yndx-game.com",
-        "insecure": false,
+        "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
